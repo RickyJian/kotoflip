@@ -6,6 +6,10 @@ class CardTag extends Equatable {
   final String id;
   final String text;
 
+  CardTag copyWith({String? id, String? text}) {
+    return CardTag(id: id ?? this.id, text: text ?? this.text);
+  }
+
   @override
   List<Object?> get props => [id, text];
 }
