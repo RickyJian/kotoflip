@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fluttertoast/fluttertoast.dart';
-import 'package:kotoflip/core/widgets/widget_constant.dart';
+
+import 'widget_constant.dart';
 
 enum MsgToastType { info, success, error }
 

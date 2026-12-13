@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:kotoflip/models/card_tag.dart';
 
+import '../../models/card_tag.dart';
 import 'no_emoji_input_formatter.dart';
 import 'widget_constant.dart';
 
@@ -37,8 +37,8 @@ class _CardTagDialogState extends State<CardTagDialog> {
   void _save() {
     final text = _tagController.text.trim();
     if (text.isEmpty) return;
+
     widget.onSaved?.call(CardTag(id: widget.tag?.id ?? '', text: text));
-    Navigator.of(context).pop();
   }
 
   @override

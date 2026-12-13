@@ -13,17 +13,30 @@ final class CardFlipped extends CreateCardEvent {
   List<Object?> get props => [];
 }
 
+final class CardTagSaved extends CreateCardEvent {
+  const CardTagSaved({required this.tag});
+
+  final model.CardTag tag;
+
+  @override
+  List<Object?> get props => [tag];
+}
+
+final class CardTagDeleted extends CreateCardEvent {
+  const CardTagDeleted({required this.id});
+
+  final String id;
+
+  @override
+  List<Object?> get props => [id];
+}
+
 final class CardSaved extends CreateCardEvent {
-  const CardSaved({
-    required this.front,
-    required this.back,
-    this.labels = const [],
-  });
+  const CardSaved({required this.front, required this.back});
 
   final String front;
   final String back;
-  final List<String> labels;
 
   @override
-  List<Object?> get props => [front, back, labels];
+  List<Object?> get props => [front, back];
 }

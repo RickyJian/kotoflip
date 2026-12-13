@@ -1,5 +1,6 @@
 import 'package:equatable/equatable.dart';
-import 'package:kotoflip/models/card_tag.dart';
+
+import 'card_tag.dart';
 
 class FlipCard extends Equatable {
   FlipCard({
